@@ -6,6 +6,7 @@
 | [HU06](HU06) | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Manuel Ortiz | 
 | [HU08](HU08) | Consultar la información detallada de un premio | Como usuario visitante quiero ver el detalle de un premio para ver a quién se ha otorgado | Manuel Ortiz |
 | [HU13](HU13) | Agregar álbum a coleccionista | Como coleccionista quiero agregar un álbum para poder venderlo o intercambiarlo | Manuel Ortiz |
+| [HU15](HU15) | Crear premios | Como coleccionista quiero crear nuevos premios para poder asociarlos a los músicos y a las bandas | Manuel Ortiz |
 
 ### Revisión
 | Criterio      | Comentario                                | Realizado por    |
